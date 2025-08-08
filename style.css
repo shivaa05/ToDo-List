@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+::-webkit-scrollbar{
+  display: none;
+}
+.wrapper {
+  height: 100vh;
+  width: 100vw;
+  background: #09081b;
+  color: #fff;
+  display: flex;
+  padding: 20px 0;
+  align-items: center;
+  flex-direction: column;
+}
+
+.content {
+  overflow-y: hidden;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 20px;
+}
+
+.welcome {
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+}
+.welcome-heading {
+  color: yellow;
+  font-size: 34px;
+}
+.desc {
+  font-size: 14px;
+}
+
+.input-container {
+  width: 100%;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-container input {
+  width: 80%;
+  height: 100%;
+  font-size: 18px;
+  padding: 5px;
+  border: none;
+}
+.input-container .add-btn {
+  border: none;
+  outline: none;
+  width: 20%;
+  height: 100%;
+  background: green;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.list-items {
+  margin-top: 10px;
+  width: 100%;
+  font-size: 20px;
+  overflow-y: scroll;
+}
+.item {
+  padding-left: 5px;
+  display: flex;
+  background: #eebfc2;
+  color: #080316;
+  margin-bottom: 15px;
+  padding-block: 3px;
+  border: 1px solid #fff;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item .delete{
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 5px;
+}
+.item .delete img {
+  filter: invert();
+  height: 100%;
+  padding: 0;
+
+  object-fit: cover;
+}
+.item .left {
+  width: 90%;
+  cursor: pointer;
+  height: 100%;
+}
+
+.item-checkbox {
+  cursor: pointer;
+  margin-right: 8px;
+}
+.completed {
+  background: rgb(162, 236, 88);
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+@media (min-width: 481px) {
+  .desc {
+    font-size: 20px;
+  }
+  h1 {
+    font-size: 44px;
+  }
+  .welcome-heading {
+    color: yellow;
+    font-size: 40px;
+  }
+  .input-container {
+    height: 45px;
+  }
+
+  .input-container input {
+    font-size: 20px;
+  }
+}
+@media (min-width: 768px) {
+  .wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .content {
+    padding: 20px;
+    background: #212121;
+    border-radius: 20px;
+    width: 80%;
+    height: 90%;
+    justify-content: flex-start;
+    border: 2px solid rgb(11, 10, 10);
+  }
+  .desc {
+    font-size: 20px;
+  }
+  h1 {
+    font-size: 44px;
+  }
+  .welcome-heading {
+    color: yellow;
+    font-size: 40px;
+  }
+  .input-container {
+    height: 45px;
+  }
+
+  .input-container input {
+    font-size: 20px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+  }
+  .input-container .add-btn {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+  .item{
+    border-radius: 10px;
+    padding: 3px 5px;
+  }
+}
+@media (min-width: 961px) {
+  .content {
+    width: 850px;
+  }
+}
